@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Musha Games: Astral Lines and Dimlight Halls</title>
+<meta name="description" content="Musha Games makes mobile games for Android: Astral Lines, a calm constellation logic puzzle, and Dimlight Halls: Horror Maze, a lantern-lit horror maze for adults.">
+<link rel="canonical" href="https://inkbymuntaha-alt.github.io/">
+<meta property="og:title" content="Musha Games">
+<meta property="og:description" content="Astral Lines and Dimlight Halls: Horror Maze, games for Android.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://inkbymuntaha-alt.github.io/">
+<meta name="theme-color" content="#0a0a14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+[{"@context":"https://schema.org","@type":"Organization","name":"Musha Games","url":"https://inkbymuntaha-alt.github.io/","email":"inkbymuntaha@gmail.com"},
+{"@context":"https://schema.org","@type":"VideoGame","name":"Astral Lines","alternateName":"Astral Lines: Star Puzzle","genre":"Puzzle","applicationCategory":"GameApplication","operatingSystem":"Android","description":"A calm constellation logic puzzle. Tap a constellation to launch it, trigger chain reactions and clear the sky in par taps.","url":"https://inkbymuntaha-alt.github.io/#astral-lines","installUrl":"https://play.google.com/store/apps/details?id=com.mushagames.astrallines","publisher":{"@type":"Organization","name":"Musha Games"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},
+{"@context":"https://schema.org","@type":"VideoGame","name":"Dimlight Halls: Horror Maze","genre":["Horror","Adventure"],"applicationCategory":"GameApplication","operatingSystem":"Android","description":"A lantern-lit horror maze. Keep your lamp burning, find three fuses on each floor and escape before the dark finds you.","url":"https://inkbymuntaha-alt.github.io/#dimlight-halls","installUrl":"https://play.google.com/store/apps/details?id=com.mushagames.dimlighthalls","publisher":{"@type":"Organization","name":"Musha Games"},"contentRating":"18+","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]
+</script>
+<style>
+:root{--ink:#0a0a14;--text:#eef0ff;--muted:#aab0e6;--gold:#ffd27a;--cyan:#6fe3ff;--lilac:#c9c4ff;--ember:#f0a95e;--line:rgba(201,196,255,.16)}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;font:400 1.0625rem/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:var(--ink);min-height:100vh}
+a{color:var(--gold)}
+a:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}
+header,main,footer{max-width:1040px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+header{padding-top:48px;padding-bottom:12px}
+.studio{font:700 clamp(2.2rem,6vw,3.4rem)/1 "Bricolage Grotesque",Inter,sans-serif;margin:0 0 10px;color:#fff1cf;letter-spacing:-.02em}
+.tag{margin:0;color:var(--muted);max-width:52ch}
+.game{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:44px 0;border-top:1px solid var(--line);margin-top:28px}
+.game h2{font:700 clamp(2rem,5vw,3.2rem)/1.05 "Bricolage Grotesque",Inter,sans-serif;margin:0 0 14px;color:#fff1cf;letter-spacing:-.01em}
+.lead{font-size:1.2rem;margin:0 0 22px;max-width:32ch}
+#astral-lines{background:radial-gradient(900px 500px at 10% 0%,#26307f55 0%,transparent 60%)}
+#astral-lines .lead{color:var(--lilac)}
+#dimlight-halls{background:radial-gradient(700px 420px at 80% 50%,#6a3a1455 0%,transparent 65%)}
+#dimlight-halls .lead{color:#f3d3a8}
+.btn{display:inline-block;background:linear-gradient(#ffe29a,#ffb94a);color:#2a1a00;font-weight:600;text-decoration:none;padding:14px 26px;border-radius:999px}
+.btn:hover{filter:brightness(1.06)}
+.btn.ember{background:linear-gradient(#ffcf8f,#e2843a);color:#2a1100}
+.links{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin-top:4px}
+.small{font-size:.95rem;color:var(--muted)}
+svg,.art img{width:100%;height:auto;display:block;max-width:100%}
+.art img{max-width:300px;margin:0 auto;border-radius:22%;box-shadow:0 0 60px rgba(240,169,94,.28)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:26px}
+.cols h3{margin:0;font-size:1.02rem}
+.cols p{margin:6px 0 0;color:var(--muted)}
+.full{grid-column:1/-1}
+.note{color:var(--muted);font-size:.95rem;margin:18px 0 0}
+.age{display:inline-block;font:600 .8rem/1 Inter,sans-serif;letter-spacing:.06em;border:1px solid var(--ember);color:var(--ember);padding:5px 8px;border-radius:6px;margin-bottom:14px}
+footer{padding-top:32px;padding-bottom:56px;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line);margin-top:28px}
+@media (max-width:760px){.game{grid-template-columns:1fr}.cols{grid-template-columns:1fr}.art{order:-1}}
+</style>
+</head>
+<body>
+<header>
+  <p class="studio">Musha Games</p>
+  <p class="tag">Small, carefully made games for Android.</p>
+</header>
+<main>
+  <section class="game" id="dimlight-halls">
+    <div>
+      <span class="age">18+</span>
+      <h2>Dimlight Halls: Horror Maze</h2>
+      <p class="lead">Your lamp is the only light in the halls. Find three fuses on each floor and reach the door before the dark finds you.</p>
+      <div class="links">
+        <a class="btn ember" href="https://play.google.com/store/apps/details?id=com.mushagames.dimlighthalls">Get it on Google Play</a>
+        <a href="https://inkbymuntaha-alt.github.io/dimlight-halls-privacy/privacy-policy.html">Privacy policy</a>
+      </div>
+    </div>
+    <div class="art"><img src="data:image/jpeg;base64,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" width="256" height="256" alt="Dimlight Halls icon: a lantern-lit explorer with red eyes in the dark behind him"></div>
+    <div class="cols full">
+      <div><h3>Light or hide</h3><p>Some monsters move only while your lamp burns. Others move only when you do.</p></div>
+      <div><h3>30 floors and Descent</h3><p>Every floor has its own colours. Then see how deep you can go.</p></div>
+      <div><h3>Weekly Nightmare</h3><p>The same 5 floors for every player, with leaderboards and achievements on Google Play Games.</p></div>
+    </div>
+    <p class="note full">Free to play. Contains optional rewarded ads and optional in-app purchases. Game text is in English.</p>
+  </section>
+
+  <section class="game" id="astral-lines">
+    <div>
+      <h2>Astral Lines</h2>
+      <p class="lead">A calm constellation logic puzzle. Plan your chain, clear the sky.</p>
+      <div class="links">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.mushagames.astrallines">Get it on Google Play</a>
+        <a href="https://inkbymuntaha-alt.github.io/astral-lines-privacy/">Privacy policy</a>
+      </div>
+    </div>
+    <div class="art"><svg viewBox="0 0 360 360" role="img" aria-label="Three constellations, each pointing a different way across a night sky">
+      <g stroke-width="3" stroke-linecap="round" fill="none">
+        <path d="M40 90 H200" stroke="#6fe3ff" opacity=".85"/><path d="M200 78 l14 12 -14 12" stroke="#c9ffff"/>
+        <path d="M300 60 V230" stroke="#ff8a7a" opacity=".85"/><path d="M288 230 l12 14 12-14" stroke="#ffd2cc"/>
+        <path d="M70 300 H230 V220" stroke="#ffd27a" opacity=".85"/><path d="M218 232 l12 -14 12 14" stroke="#fff0c8"/>
+      </g>
+      <g fill="#fff">
+        <path d="M40 76 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z" fill="#6fe3ff"/>
+        <path d="M120 82 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#fff"/>
+        <path d="M300 60 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z" fill="#ff8a7a"/>
+        <path d="M300 160 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#fff"/>
+        <path d="M70 286 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5z" fill="#ffd27a"/>
+        <path d="M230 288 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#fff"/>
+      </g>
+    </svg></div>
+    <div class="cols full">
+      <div><h3>Tap a constellation</h3><p>It flies off in the direction it points.</p></div>
+      <div><h3>Anything in its way goes first</h3><p>Blockers clear before it, so one tap can start a long chain.</p></div>
+      <div><h3>Beat par</h3><p>Clear the board within the par tap count to earn up to 3 stars.</p></div>
+    </div>
+    <p class="note full">A new Daily Board every day with a streak counter. An Atlas of 30 real constellations, each with a short astronomy fact. Undo, Restart and Hint on every board. Board skins and chain effects to make the sky your own.</p>
+    <p class="note full">Astral Lines is free to play. It contains ads, including optional rewarded videos for hints, and optional in-app purchases such as removing ads and cosmetic items.</p>
+  </section>
+</main>
+<footer>
+  Musha Games &middot; Contact: <a href="mailto:inkbymuntaha@gmail.com">inkbymuntaha@gmail.com</a>
+</footer>
+</body>
+</html>
