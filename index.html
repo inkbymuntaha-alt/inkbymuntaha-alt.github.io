@@ -1,428 +1,147 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Musha Games — Official Android Game Studio</title>
-  <meta name="description" content="Official developer website for Musha Games. Play Road Saw, Astral Lines: Star Puzzle, Word Quest, Gearfall, Horror Maze Escape: Dimlight, City Rush, and Snake worm zone 2021 Game on Google Play.">
-  <style>
-    :root {
-      color-scheme: dark light;
-      --bg: #090c12;
-      --bg-card: rgba(18, 24, 38, 0.9);
-      --bg-soft: rgba(148, 163, 184, 0.08);
-      --text: #f3f6fc;
-      --muted: #9aa6be;
-      --border: rgba(148, 163, 184, 0.16);
-      --border-strong: rgba(56, 189, 248, 0.45);
-      --accent: #38bdf8;
-      --accent-2: #818cf8;
-      --accent-3: #34d399;
-      --shadow: 0 22px 55px rgba(2, 6, 23, 0.48);
-      --radius: 20px;
-    }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Musha Games — Android Games on Google Play</title>
+<meta name="description" content="Official website of Musha Games: Gearfall, Coil Clash, City Rush, Word Quest, Dimlight, Astral Lines and Road Saw, with Google Play links and privacy policies.">
+<style>
+:root{--bg:#0a0d16;--card:#141927;--text:#f4f6fd;--muted:#a3adc4;--line:#252d42;--a:#38bdf8;--b:#a78bfa}
+@media (prefers-color-scheme:light){:root{--bg:#f4f6fc;--card:#fff;--text:#111729;--muted:#52607a;--line:#e0e5f0;--a:#0369a1;--b:#6d28d9}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;color:var(--text);background:radial-gradient(800px 460px at 10% 0,rgba(56,189,248,.18),transparent 65%),radial-gradient(800px 460px at 95% 4%,rgba(167,139,250,.2),transparent 65%),var(--bg)}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,100% - 32px);margin:0 auto}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:18px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.1rem}
+.brand b{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;color:#fff;background:linear-gradient(135deg,#0284c7,#7c3aed)}
+nav .links{display:flex;gap:20px;color:var(--muted);font-size:.94rem}
+.hero{text-align:center;padding:56px 0 48px}
+h1{font-size:clamp(2.2rem,7vw,4rem);line-height:1.08;margin:0 auto 16px;max-width:15ch;letter-spacing:-.03em}
+h1 span{background:linear-gradient(100deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:54ch;margin:0 auto 26px;font-size:1.08rem}
+.btn{display:inline-block;padding:10px 18px;border-radius:12px;border:1px solid var(--line);font-weight:650;font-size:.92rem}
+.btn.main{background:linear-gradient(135deg,#0284c7,#7c3aed);border-color:transparent;color:#fff}
+.btn:hover{filter:brightness(1.12);border-color:var(--a)}
+h2{font-size:1.7rem;margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:22px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 44px rgba(2,6,23,.3)}
+.shot{aspect-ratio:16/9;background:linear-gradient(135deg,#0c4a6e,#4c1d95)}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.body{display:flex;flex-direction:column;flex:1;padding:18px;gap:12px}
+.head{display:flex;gap:14px;align-items:center}
+.icon{width:62px;height:62px;border-radius:16px;flex:none;background:var(--line)}
+h3{margin:0;font-size:1.13rem;line-height:1.3}
+.cat{color:var(--muted);font-size:.84rem}
+.body p{margin:0;color:var(--muted);font-size:.93rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:.76rem;padding:3px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.box{margin-top:56px;padding:28px;border:1px solid var(--line);border-radius:22px;background:var(--card);text-align:center}
+.box p{color:var(--muted);margin:0 0 18px}
+footer{margin-top:40px;padding:26px 0 40px;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:.88rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="brand" href="#"><b>M</b>Musha Games</a>
+  <div class="links"><a href="#games">Games</a><a href="#contact">Contact</a></div>
+</nav>
 
-    @media (prefers-color-scheme: light) {
-      :root {
-        --bg: #f4f6fb;
-        --bg-card: rgba(255, 255, 255, 0.95);
-        --bg-soft: rgba(15, 23, 42, 0.045);
-        --text: #0f172a;
-        --muted: #475569;
-        --border: rgba(15, 23, 42, 0.1);
-        --border-strong: rgba(2, 132, 199, 0.45);
-        --accent: #0284c7;
-        --accent-2: #4f46e5;
-        --accent-3: #059669;
-        --shadow: 0 18px 42px rgba(15, 23, 42, 0.08);
-      }
-    }
+<header class="hero">
+  <h1>Games you can <span>jump straight into</span></h1>
+  <p>Seven Android games from Musha Games: arcade, puzzle, racing, runner and horror.</p>
+  <a class="btn main" href="#games">See all games</a>
+  <a class="btn" href="https://play.google.com/store/apps/developer?id=Musha+Games">Our Google Play page</a>
+</header>
 
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+<main>
+<h2 id="games">Our games</h2>
+<div class="grid">
 
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background:
-        radial-gradient(920px 520px at 10% -6%, rgba(56, 189, 248, 0.18), transparent 60%),
-        radial-gradient(780px 480px at 92% 4%, rgba(129, 140, 248, 0.18), transparent 62%),
-        var(--bg);
-      color: var(--text);
-      line-height: 1.58;
-      min-height: 100vh;
-    }
+<article class="card">
+  <div class="shot"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphb2iTnnabkCEKT0-EYDLZSOMESSMCkYczqdbdXGTNj2aGY1S0xL3qfknHBe8UuZnBSl2lfXJ_F9SxM8Ezl8o9N5-fm6GZs=w526-h296" alt="" loading="lazy" onerror="this.remove()"></div>
+  <div class="body">
+    <div class="head"><img class="icon" src="https://play-lh.googleusercontent.com/pcsb/AEecphZK_-LbeTsGrTphZMi6Ot906WBka94Kz7MKDMNcZXfYpg5dkcqOofnK-T75lJePez5OfUQOPxIHYnZswSSaLo2CYVpCSQ=s200" alt="Gearfall icon"><div><h3>Tower Ball Drop 3D: Gearfall</h3><span class="cat">Arcade</span></div></div>
+    <p>Twist the spiral tower and drop the ball through the gaps. Boss towers, a daily tower, puzzle mode and a tower builder.</p>
+    <div class="tags"><span>★ 4.1</span><span>50K+ downloads</span><span>All ages</span><span>Contains ads</span></div>
+    <div class="actions"><a class="btn main" href="https://play.google.com/store/apps/details?id=com.hk.BallFallen">Get it on Google Play</a><a class="btn" href="https://inkbymuntaha-alt.github.io/gearfall-privacy/">Privacy</a></div>
+  </div>
+</article>
 
-    a { color: inherit; text-decoration: none; }
+<article class="card">
+  <div class="shot"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphYkwjJt084yUfDaFISMjHmPkGeiYLZ2RWBTJQ6FKHEW4DCYzOke1Nc_qsgAyE8uHxTnR5dWS9c38_86E9dOEqKtF301FdQ=w526-h296" alt="" loading="lazy" onerror="this.remove()"></div>
+  <div class="body">
+    <div class="head"><img class="icon" src="https://play-lh.googleusercontent.com/pcsb/AEecphbfCFaUv1Kkr7VYlfAj0O-B-QRX3J9izw8tKu-voGRgSnMU84FM0XyV202l9uAmMxXcfQBqYGapFz_PP0OTxisIP4km1w=s200" alt="Coil Clash icon"><div><h3>Coil Clash: Offline Snake Game</h3><span class="cat">Casual</span></div></div>
+    <p>Offline snake arena with AI rivals, Monsoon Royale, daily challenges, evolving powers and 20 skins.</p>
+    <div class="tags"><span>★ 3.8 (26)</span><span>5K+ downloads</span><span>3+</span><span>Contains ads</span></div>
+    <div class="actions"><a class="btn main" href="https://play.google.com/store/apps/details?id=com.Hk.SnakeWorld">Get it on Google Play</a><a class="btn" href="https://inkbymuntaha-alt.github.io/coilclash-privacy.html">Privacy</a></div>
+  </div>
+</article>
 
-    .container {
-      width: min(1120px, 100% - 2rem);
-      margin: 0 auto;
-    }
+<article class="card">
+  <div class="shot"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphYGh_ebmxV2ofF5NZ7fGQi3X3er99tyiXzhQnTJlVU4CK1rO0l9xjztE9XwP_hTcS42iw2ZP7CC-mUWSrqo6oPjWK0A5Q=w526-h296" alt="" loading="lazy" onerror="this.remove()"></div>
+  <div class="body">
+    <div class="head"><img class="icon" src="https://play-lh.googleusercontent.com/pcsb/AEecphY2oI9FsZ-B2Caj9goE64E1-RkKLmB-5W42J9B-onF3TRPVBbv4UWcBvOJQLidjIERSTW-M1tR3uYvVs0Fu_whg10amBgI=s200" alt="City Rush icon"><div><h3>City Rush: crowd runner</h3><span class="cat">Strategy</span></div></div>
+    <p>Grow your crowd through multiplier gates across 5 day-to-night 3D cities, with boss battles and endless mode.</p>
+    <div class="tags"><span>500+ downloads</span><span>7+</span><span>Ads and in-app purchases</span></div>
+    <div class="actions"><a class="btn main" href="https://play.google.com/store/apps/details?id=com.mushagames.cityrushcrowdrunner">Get it on Google Play</a><a class="btn" href="https://inkbymuntaha-alt.github.io/coil-clash/city-rush/">Privacy</a></div>
+  </div>
+</article>
 
-    header.nav {
-      position: sticky;
-      top: 0;
-      z-index: 30;
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      background: color-mix(in srgb, var(--bg) 80%, transparent);
-      border-bottom: 1px solid var(--border);
-    }
+<article class="card">
+  <div class="shot"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphYO1FLB0jkBU7OJpvtHuVWXeIwLPLa5zuJKwUxNMaGSW-lYDAlUuQxOUAzdO_tDuy6aNstEoSyVDh2O2Ra1LydMobHXi7e9=w526-h296" alt="" loading="lazy" onerror="this.remove()"></div>
+  <div class="body">
+    <div class="head"><img class="icon" src="https://play-lh.googleusercontent.com/pcsb/AEecphaBRW3gE1wWhrEeayuWXRguNBkjckLmUmnbTkL1m_nkiJzFm8Zm8fZfIoYuolGZOm-niMZxlt1M91i1W8opg-ZwFFzkP5WE=s200" alt="Word Quest icon"><div><h3>Word Quest: Search &amp; Connect</h3><span class="cat">Puzzle</span></div></div>
+    <p>Relaxing word search and word connect with no timer, 500+ handcrafted levels, a daily word and postcards to collect.</p>
+    <div class="tags"><span>★ 5.0 (5)</span><span>100+ downloads</span><span>3+</span><span>Ads and in-app purchases</span></div>
+    <div class="actions"><a class="btn main" href="https://play.google.com/store/apps/details?id=com.mushagames.wordquestpuzzlegame">Get it on Google Play</a><a class="btn" href="https://inkbymuntaha-alt.github.io/wordquest-privacy.html">Privacy</a></div>
+  </div>
+</article>
 
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      padding: 0.95rem 0;
-    }
+<article class="card">
+  <div class="shot"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphallo4DOhPaFVTkfnrKMnuB-gsWk7lK57C5Ux-Bsuo4aksO30ugdG4W3bZlrFYI2MDp0vqybWYeLrk35R4j_9MALp1G_A8=w526-h296" alt="" loading="lazy" onerror="this.remove()"></div>
+  <div class="body">
+    <div class="head"><img class="icon" src="https://play-lh.googleusercontent.com/pcsb/AEecphYRIUMPGlwFr5zL9pz5kw24cECkn-OM8eE7zeEr2n3_tMMYWQLh0qjf3jJblKTNt0n1vqMv581qmBhGIFxoI79bSp4-0t2R=s200" alt="Dimlight icon"><div><h3>Horror Maze Escape: Dimlight</h3><span class="cat">Adventure</span></div></div>
+    <p>Find the fuses on 30 dark floors. Your oil lamp lights the way but draws the monsters, so choose when to hide.</p>
+    <div class="tags"><span>12+</span><span>Ads and in-app purchases</span></div>
+    <div class="actions"><a class="btn main" href="https://play.google.com/store/apps/details?id=com.mushagames.dimlighthalls">Get it on Google Play</a><a class="btn" href="https://inkbymuntaha-alt.github.io/dimlight-halls-privacy/privacy-policy.html">Privacy</a></div>
+  </div>
+</article>
 
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.65rem;
-      font-weight: 800;
-      font-size: 1.06rem;
-      letter-spacing: -0.01em;
-    }
+<article class="card">
+  <div class="shot"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphbrB02g0yHTTb2lddwvhVw8C02LG9n0Fb5X-sQYplkqqfhgpmNNAifIG6RRPJZVjfzcXqHMj7rAHrNoDh_6H4PPtkzNtvE=w526-h296" alt="" loading="lazy" onerror="this.remove()"></div>
+  <div class="body">
+    <div class="head"><img class="icon" src="https://play-lh.googleusercontent.com/pcsb/AEecphZxLmspZYo7cYD4qHQZIEEq98mPrNYa4ByzzkenPwS5-PAJXQJzO6kGrptZAZsbCe_8OjpE_YrQepxukT1gkJaV0-Ddcw=s200" alt="Astral Lines icon"><div><h3>Star Puzzle Game: Astral Lines</h3><span class="cat">Puzzle</span></div></div>
+    <p>Tap constellations, set off chain reactions and clear the sky in as few taps as you can. No timers.</p>
+    <div class="tags"><span>3+</span><span>Ads and in-app purchases</span></div>
+    <div class="actions"><a class="btn main" href="https://play.google.com/store/apps/details?id=com.mushagames.astrallines">Get it on Google Play</a><a class="btn" href="https://inkbymuntaha-alt.github.io/astral-lines-privacy/">Privacy</a></div>
+  </div>
+</article>
 
-    .brand-mark {
-      width: 36px;
-      height: 36px;
-      border-radius: 11px;
-      display: grid;
-      place-items: center;
-      font-weight: 900;
-      color: #fff;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      box-shadow: 0 8px 20px rgba(56, 189, 248, 0.28);
-    }
+<article class="card">
+  <div class="shot"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphbOJfGGS2Ue-V9WjGZKGwBE2y8NZPyEEDwdqBMgLqYj_xBiPHtf4OQD0cMAxUNgfk7tquePm3_KFdAVPv3CFFc0iGiOJg=w526-h296" alt="" loading="lazy" onerror="this.remove()"></div>
+  <div class="body">
+    <div class="head"><img class="icon" src="https://play-lh.googleusercontent.com/pcsb/AEecphal_550mQA5RzeCJ9948xRzzUlK-sFjx9nUT3GNENn8VNI0KOkyqU1uLkqc6NVCVOaU5vz_7zy-L5bltwS37tHzq5zGAtw=s200" alt="Road Saw icon"><div><h3>Road Saw: 2D Car Shooting Game</h3><span class="cat">Racing</span></div></div>
+    <p>Build a war car with saws and guns. 500 levels, 100 vehicles and 50 boss fights, all playable offline.</p>
+    <div class="tags"><span>Paid</span><span>7+</span><span>No ads</span><span>No data collected</span></div>
+    <div class="actions"><a class="btn main" href="https://play.google.com/store/apps/details?id=com.inkbymuntaha.roadsaw">Get it on Google Play</a><a class="btn" href="https://inkbymuntaha-alt.github.io/roadsaw-privacy/">Privacy</a></div>
+  </div>
+</article>
 
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 1.3rem;
-      font-size: 0.92rem;
-      color: var(--muted);
-      font-weight: 500;
-    }
+</div>
 
-    .nav-links a:hover { color: var(--text); }
+<section class="box" id="contact">
+  <h2>Contact us</h2>
+  <p>Questions, bug reports or privacy requests: inkbymuntaha@gmail.com</p>
+  <a class="btn main" href="mailto:inkbymuntaha@gmail.com">Email Musha Games</a>
+</section>
+</main>
 
-    .hero {
-      padding: 4.5rem 0 2.75rem;
-    }
-
-    .pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.36rem 0.85rem;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--bg-card);
-      color: var(--muted);
-      font-size: 0.82rem;
-      font-weight: 600;
-    }
-
-    .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 999px;
-      background: var(--accent-3);
-      box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.16);
-    }
-
-    h1 {
-      margin: 1.1rem 0 0.85rem;
-      font-size: clamp(2.2rem, 5vw, 3.6rem);
-      line-height: 1.07;
-      letter-spacing: -0.03em;
-      max-width: 16ch;
-    }
-
-    .gradient-text {
-      background: linear-gradient(120deg, var(--accent), var(--accent-2));
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    .hero-copy {
-      margin: 0;
-      max-width: 62ch;
-      color: var(--muted);
-      font-size: 1.05rem;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.85rem;
-      margin-top: 1.65rem;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.45rem;
-      padding: 0.72rem 1.2rem;
-      border-radius: 12px;
-      font-weight: 600;
-      font-size: 0.92rem;
-      border: 1px solid var(--border);
-      transition: transform 0.15s ease, border-color 0.15s ease;
-      cursor: pointer;
-    }
-
-    .btn:hover {
-      transform: translateY(-1px);
-      border-color: var(--border-strong);
-    }
-
-    .btn-primary {
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      color: #fff;
-      border-color: transparent;
-      box-shadow: 0 12px 26px rgba(56, 189, 248, 0.24);
-    }
-
-    .btn-secondary {
-      background: var(--bg-card);
-      color: var(--text);
-    }
-
-    .stats {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 0.95rem;
-      margin-top: 2.25rem;
-    }
-
-    .stat {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 1rem 1.15rem;
-    }
-
-    .stat strong {
-      display: block;
-      font-size: 1.35rem;
-      letter-spacing: -0.02em;
-    }
-
-    .stat span {
-      color: var(--muted);
-      font-size: 0.84rem;
-    }
-
-    section.block {
-      padding: 2.2rem 0;
-    }
-
-    .section-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 1rem;
-      margin-bottom: 1.35rem;
-    }
-
-    h2 {
-      margin: 0;
-      font-size: 1.55rem;
-      letter-spacing: -0.02em;
-    }
-
-    .section-sub {
-      margin: 0.25rem 0 0;
-      color: var(--muted);
-      font-size: 0.93rem;
-    }
-
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-    }
-
-    .filter-btn {
-      background: var(--bg-card);
-      color: var(--muted);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 0.42rem 0.88rem;
-      font-size: 0.83rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .filter-btn.active,
-    .filter-btn:hover {
-      color: var(--text);
-      border-color: var(--border-strong);
-      background: var(--bg-soft);
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1.2rem;
-    }
-
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.45rem;
-      box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 1.1rem;
-      transition: transform 0.18s ease, border-color 0.18s ease;
-    }
-
-    .card:hover {
-      transform: translateY(-3px);
-      border-color: var(--border-strong);
-    }
-
-    .card-top {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.95rem;
-    }
-
-    .game-icon {
-      width: 60px;
-      height: 60px;
-      border-radius: 15px;
-      flex-shrink: 0;
-      display: grid;
-      place-items: center;
-      font-weight: 800;
-      font-size: 1rem;
-      color: #fff;
-      overflow: hidden;
-      border: 1px solid var(--border);
-    }
-
-    .game-icon img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .ic-roadsaw { background: linear-gradient(135deg, #f97316, #ef4444); }
-    .ic-astral { background: linear-gradient(135deg, #3b82f6, #8b5cf6); }
-    .ic-wordquest { background: linear-gradient(135deg, #ec4899, #8b5cf6); }
-    .ic-gearfall { background: linear-gradient(135deg, #10b981, #0ea5e9); }
-    .ic-dimlight { background: linear-gradient(135deg, #334155, #0f172a); }
-    .ic-cityrush { background: linear-gradient(135deg, #06b6d4, #2563eb); }
-    .ic-snake { background: linear-gradient(135deg, #22c55e, #0d9488); }
-
-    .title-wrap {
-      flex: 1;
-      min-width: 0;
-    }
-
-    .card h3 {
-      margin: 0 0 0.28rem;
-      font-size: 1.14rem;
-      line-height: 1.25;
-      letter-spacing: -0.01em;
-    }
-
-    .tagline {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.87rem;
-    }
-
-    .meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.42rem;
-      margin-top: 0.85rem;
-    }
-
-    .badge {
-      font-size: 0.74rem;
-      font-weight: 600;
-      color: var(--muted);
-      background: var(--bg-soft);
-      padding: 0.24rem 0.6rem;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-    }
-
-    .card-desc {
-      margin: 0.85rem 0 0;
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    .card-footer {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.65rem;
-      padding-top: 0.9rem;
-      border-top: 1px solid var(--border);
-    }
-
-    .link-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.55rem;
-    }
-
-    .btn-sm {
-      padding: 0.5rem 0.88rem;
-      border-radius: 10px;
-      font-size: 0.83rem;
-      font-weight: 600;
-    }
-
-    .updated {
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-
-    .panel {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.65rem;
-      display: grid;
-      grid-template-columns: 1.45fr 1fr;
-      gap: 1.25rem;
-      align-items: center;
-      box-shadow: var(--shadow);
-    }
-
-    .panel h2 { margin-bottom: 0.4rem; }
-    .panel p { margin: 0; color: var(--muted); font-size: 0.94rem; }
-
-    .panel-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.7rem;
-      justify-content: flex-end;
-    }
-
-    footer {
-      margin-top: 2.5rem;
-      padding: 1.75rem 0 2.75rem;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.87rem;
-      display: flex;
+<footer>© 2026 Musha Games · <a href="app-ads.txt">app-ads.txt</a><br>Google Play is a trademark of Google LLC.</footer>
+</div>
+</body>
+</html>
