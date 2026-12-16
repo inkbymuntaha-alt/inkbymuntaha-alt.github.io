@@ -9,7 +9,6 @@
     :root {
       color-scheme: dark light;
       --bg: #0b0e14;
-      --bg-elev: #121722;
       --bg-card: rgba(20, 26, 39, 0.86);
       --text: #f3f6fc;
       --muted: #9aa6be;
@@ -25,7 +24,6 @@
     @media (prefers-color-scheme: light) {
       :root {
         --bg: #f4f6fb;
-        --bg-elev: #ffffff;
         --bg-card: rgba(255, 255, 255, 0.92);
         --text: #0f172a;
         --muted: #475569;
@@ -38,13 +36,8 @@
       }
     }
 
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
@@ -58,10 +51,7 @@
       min-height: 100vh;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; text-decoration: none; }
 
     .container {
       width: min(1040px, 100% - 2rem);
@@ -116,13 +106,9 @@
       color: var(--muted);
     }
 
-    .nav-links a:hover {
-      color: var(--text);
-    }
+    .nav-links a:hover { color: var(--text); }
 
-    .hero {
-      padding: 4.75rem 0 3.25rem;
-    }
+    .hero { padding: 4.75rem 0 3.25rem; }
 
     .pill {
       display: inline-flex;
@@ -135,7 +121,6 @@
       color: var(--muted);
       font-size: 0.82rem;
       font-weight: 600;
-      letter-spacing: 0.01em;
     }
 
     .dot {
@@ -179,13 +164,12 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.5rem;
       padding: 0.76rem 1.25rem;
       border-radius: 12px;
       font-weight: 600;
       font-size: 0.94rem;
       border: 1px solid var(--border);
-      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+      transition: transform 0.15s ease, border-color 0.15s ease;
     }
 
     .btn:hover {
@@ -205,17 +189,9 @@
       color: var(--text);
     }
 
-    section.block {
-      padding: 2.25rem 0;
-    }
+    section.block { padding: 2.25rem 0; }
 
-    .section-head {
-      display: flex;
-      align-items: end;
-      justify-content: space-between;
-      gap: 1rem;
-      margin-bottom: 1.35rem;
-    }
+    .section-head { margin-bottom: 1.35rem; }
 
     h2 {
       margin: 0;
@@ -233,18 +209,6 @@
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 1.15rem;
-    }
-
-    @media (max-width: 720px) {
-      .grid {
-        grid-template-columns: 1fr;
-      }
-      .nav-links {
-        display: none;
-      }
-      .hero {
-        padding-top: 3.25rem;
-      }
     }
 
     .card {
@@ -281,7 +245,6 @@
       font-weight: 800;
       font-size: 0.95rem;
       color: #fff;
-      letter-spacing: 0.02em;
     }
 
     .ic-roadsaw { background: linear-gradient(135deg, #f97316, #ef4444); }
@@ -301,7 +264,6 @@
     .card h3 {
       margin: 0.85rem 0 0.35rem;
       font-size: 1.18rem;
-      letter-spacing: -0.01em;
     }
 
     .card p {
@@ -313,15 +275,12 @@
     .card-link {
       display: inline-flex;
       align-items: center;
-      gap: 0.35rem;
       font-size: 0.9rem;
       font-weight: 600;
       color: var(--accent);
     }
 
-    .card-link:hover {
-      text-decoration: underline;
-    }
+    .card-link:hover { text-decoration: underline; }
 
     .panel {
       background: var(--bg-card);
@@ -335,33 +294,14 @@
       box-shadow: var(--shadow);
     }
 
-    @media (max-width: 720px) {
-      .panel {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .panel h2 {
-      margin-bottom: 0.4rem;
-    }
-
-    .panel p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
+    .panel h2 { margin-bottom: 0.4rem; }
+    .panel p { margin: 0; color: var(--muted); font-size: 0.95rem; }
 
     .panel-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 0.7rem;
       justify-content: flex-end;
-    }
-
-    @media (max-width: 720px) {
-      .panel-actions {
-        justify-content: flex-start;
-      }
     }
 
     footer {
@@ -383,8 +323,13 @@
       gap: 1rem;
     }
 
-    .footer-links a:hover {
-      color: var(--text);
+    .footer-links a:hover { color: var(--text); }
+
+    @media (max-width: 720px) {
+      .grid, .panel { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero { padding-top: 3.25rem; }
+      .panel-actions { justify-content: flex-start; }
     }
   </style>
 </head>
@@ -421,5 +366,21 @@
 
     <section class="block" id="games">
       <div class="section-head">
-        <div>
-          <h2>Games &amp; Policies</h2>
+        <h2>Games &amp; Policies</h2>
+        <p class="section-sub">Every title links straight to its live privacy policy page.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <div class="game-icon ic-roadsaw" aria-hidden="true">RS</div>
+              <span class="badge">Offline Play</span>
+            </div>
+            <h3>Road Saw</h3>
+            <p>Progress stays saved locally on your phone with no ads, no analytics, and no personal data collected.</p>
+          </div>
+          <a class="card-link" href="./roadsaw-privacy/">Privacy Policy &rarr;</a>
+        </article>
+
+        <article class="card">
+          <div>
