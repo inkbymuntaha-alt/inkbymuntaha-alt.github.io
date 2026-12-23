@@ -46,3 +46,5 @@ https://inkbymuntaha-alt.github.io/games/spoolie/guide/
 https://inkbymuntaha-alt.github.io/games/spoolie/de/
 https://inkbymuntaha-alt.github.io/games/spoolie/es/
 https://inkbymuntaha-alt.github.io/games/spoolie/pt/
+https://inkbymuntaha-alt.github.io/games/spoolie/hi/
+https://inkbymuntaha-alt.github.io/games/spoolie/ja/
