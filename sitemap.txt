@@ -41,3 +41,8 @@ https://inkbymuntaha-alt.github.io/press/
 https://inkbymuntaha-alt.github.io/games/offline-android-games/hi/
 https://inkbymuntaha-alt.github.io/games/coil-clash-snake/hi/
 https://inkbymuntaha-alt.github.io/spoolie-privacy.html
+https://inkbymuntaha-alt.github.io/games/spoolie/
+https://inkbymuntaha-alt.github.io/games/spoolie/guide/
+https://inkbymuntaha-alt.github.io/games/spoolie/de/
+https://inkbymuntaha-alt.github.io/games/spoolie/es/
+https://inkbymuntaha-alt.github.io/games/spoolie/pt/
