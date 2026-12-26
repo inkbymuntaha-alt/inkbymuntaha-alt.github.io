@@ -14,6 +14,15 @@
 - Game language: English
 - Google Play: https://play.google.com/store/apps/details?id=com.mushagames.spoolie
 
+## Other games
+
+- [Coil Clash](https://inkbymuntaha-alt.github.io/games/coil-clash-snake/): snake arena against AI rivals. Works offline. Free, optional ads, none during matches. Google Play: https://play.google.com/store/apps/details?id=com.Hk.SnakeWorld
+- [Word Quest](https://inkbymuntaha-alt.github.io/games/word-quest/): word search and word connect. No timer, works offline. Free with ads and purchases; one purchase removes banners and full-screen ads. Google Play: https://play.google.com/store/apps/details?id=com.mushagames.wordquestpuzzlegame
+- [Astral Lines](https://inkbymuntaha-alt.github.io/games/astral-lines/): arrow puzzle with chain reactions. No timer, works offline. Free with ads and purchases. Google Play: https://play.google.com/store/apps/details?id=com.mushagames.astrallines
+- [Dimlight](https://inkbymuntaha-alt.github.io/games/dimlight/): 2D horror maze with 30 floors. Works offline. Free with ads and purchases. Rated 12+. Google Play: https://play.google.com/store/apps/details?id=com.mushagames.dimlighthalls
+- [City Rush](https://inkbymuntaha-alt.github.io/games/city-rush/): 3D crowd runner with five cities and boss fights. Free with ads and purchases. Rated 7+. Google Play: https://play.google.com/store/apps/details?id=com.mushagames.cityrushcrowdrunner
+- [Road Saw](https://inkbymuntaha-alt.github.io/games/road-saw/): build a car, 500 levels. Works offline. Paid, no ads, no in-app purchases. Google Play: https://play.google.com/store/apps/details?id=com.inkbymuntaha.roadsaw
+
 ## Pages
 
 - [About Spoolie](https://inkbymuntaha-alt.github.io/games/spoolie/): details, screenshots, questions and answers

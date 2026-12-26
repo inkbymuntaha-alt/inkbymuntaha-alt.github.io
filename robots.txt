@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://inkbymuntaha-alt.github.io/sitemap.xml
+Sitemap: https://inkbymuntaha-alt.github.io/sitemap.txt
