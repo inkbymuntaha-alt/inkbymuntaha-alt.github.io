@@ -49,3 +49,6 @@ https://inkbymuntaha-alt.github.io/games/spoolie/pt/
 https://inkbymuntaha-alt.github.io/games/spoolie/hi/
 https://inkbymuntaha-alt.github.io/games/spoolie/ja/
 https://inkbymuntaha-alt.github.io/games/sorting-games-for-adults/
+https://inkbymuntaha-alt.github.io/games/spoolie/fr/
+https://inkbymuntaha-alt.github.io/games/spoolie/it/
+https://inkbymuntaha-alt.github.io/games/spoolie/ko/
