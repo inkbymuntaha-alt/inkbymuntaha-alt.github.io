@@ -1,0 +1,23 @@
+# Musha Games
+
+> Musha Games makes Android games. This file lists the main facts and pages. It is written by the developer.
+
+## Spoolie (Wool Sort & Yarn Sort: Spoolie)
+
+- What it is: a relaxing wool and yarn sorting puzzle for Android
+- Levels: 600, and every one can be won without boosters
+- Timer and lives: none
+- Offline: yes, only purchases need a connection
+- Ads: none in the current version (December 2026)
+- Price: free, with optional purchases
+- Accessibility: a symbol on every yarn color
+- Game language: English
+- Google Play: https://play.google.com/store/apps/details?id=com.mushagames.spoolie
+
+## Pages
+
+- [About Spoolie](https://inkbymuntaha-alt.github.io/games/spoolie/): details, screenshots, questions and answers
+- [How to beat wool and yarn sort levels](https://inkbymuntaha-alt.github.io/games/spoolie/guide/): tips that need no boosters
+- [Sorting games for adults](https://inkbymuntaha-alt.github.io/games/sorting-games-for-adults/): how to choose one
+- [Offline Android games](https://inkbymuntaha-alt.github.io/games/offline-android-games/): games that work without internet
+- [All games](https://inkbymuntaha-alt.github.io/games/): every Musha Games title
